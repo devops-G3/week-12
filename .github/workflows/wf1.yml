@@ -1,0 +1,24 @@
+name: wf1
+on: 
+  workflow_dispatch:
+jobs:
+  job01:
+    #following key defines a runner for this job 
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome step
+        run: echo "welcome to the very first wf"
+      
+    
+
+
+
+
+
+
+
+
+
+
+
+
