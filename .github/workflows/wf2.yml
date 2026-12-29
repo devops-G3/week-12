@@ -13,4 +13,18 @@ jobs:
     steps:
       - name: step 01
         run: echo "step01 in job02"
-      
+      - name: check sw installations
+        run:
+          git --version
+          node --version
+          npm --version
+  job03:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Third job step01
+        run: 
+          echo "${{github.actor}}"
+          echo "${{github.repository}}"
+          echo "${{github.sha}}"
+          echo "${{runner.os}}"
+          echo "${{runner.arch}}"
